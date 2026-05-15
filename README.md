@@ -2,50 +2,66 @@
 
 # Soc Ops
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+## Social Bingo for real-world connection
 
-📚 **[View Lab Guide](workshop/GUIDE.md)**
+Soc Ops transforma encontros presenciais em uma experiência divertida e memorável: jogue um bingo social, conheça outras pessoas do grupo e marque uma linha ao responder perguntas que realmente geram conversa.
 
----
+- 🎯 Ideal para workshops, eventos de integração e encontros sociais.
+- 🧠 Combina prompts de icebreaker com um jogo de tabuleiro dinâmico.
+- 🚀 Projetado para aprendizado prático em desenvolvimento de software e experiência do usuário.
 
-## 📚 Lab Guide
-
-| Part | Title |
-|------|-------|
-| [**00**](workshop/00-overview.md) | Overview & Checklist |
-| [**01**](workshop/01-setup.md) | Setup & Context Engineering |
-| [**02**](workshop/02-design.md) | Design-First Frontend |
-| [**03**](workshop/03-quiz-master.md) | Custom Quiz Master |
-| [**04**](workshop/04-multi-agent.md) | Multi-Agent Development |
-
-> 📝 Lab guides are also available in the [`workshop/`](workshop/) folder for offline reading.
+> **Experimente localmente:** construa, rode e abra `http://localhost:8080`.
 
 ---
 
-## Prerequisites
-
-- [Java 21 JDK](https://adoptium.net/) or higher
-- [Apache Maven 3.9+](https://maven.apache.org/) (or use the included Maven Wrapper)
-
-## Run
-
-```bash
-cd socops
-./mvnw spring-boot:run
-```
-
-## Build
+## 🚀 Comece rápido
 
 ```bash
 cd socops
 ./mvnw clean package
+./mvnw spring-boot:run
 ```
 
-## Test
+Abra: `http://localhost:8080`
+
+---
+
+## ⭐ Funcionalidades principais
+
+- Geração de tabuleiro Bingo com prompts aleatórios
+- API REST simples para pedir um novo cartão
+- Interface HTML leve usando Thymeleaf
+- Build e testes automatizados com Maven
+- Lint e estilo com Spotless + Checkstyle
+
+---
+
+## 🧪 Senhas de desenvolvimento
 
 ```bash
 cd socops
+./mvnw clean package
 ./mvnw test
+./mvnw spotless:apply
+./mvnw verify
 ```
 
-Deploys automatically to GitHub Pages on push to `main`.
+---
+
+## 📚 Aprenda e contribua
+
+- 📘 **Guia do workshop:** [workshop/GUIDE.md](workshop/GUIDE.md)
+- 🔧 Explore o código:
+  - `socops/src/main/java/com/socops/web/BingoRestController.java`
+  - `socops/src/main/java/com/socops/service/BoardAssembler.java`
+  - `socops/src/main/java/com/socops/data/IcebreakerPrompts.java`
+  - `socops/src/main/resources/templates/game.html`
+- 📝 Leia `WELCOME.md` para um tour rápido do workspace.
+
+---
+
+## 📌 Sobre este repo
+
+Este projeto também serve como base para um workshop hands-on de design e desenvolvimento, com guias passo a passo para criar experiências de frontend, APIs e agentes inteligentes.
+
+> A integração com GitHub Pages é usada para deploy automático ao enviar mudanças para a branch `main`.
